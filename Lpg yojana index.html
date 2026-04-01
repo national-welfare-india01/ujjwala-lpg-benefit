@@ -1,0 +1,509 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, viewport-fit=cover">
+    <title>PM Ujjwala LPG Yojana 2.0 | भारत सरकार | 3 फ्री सिलेंडर</title>
+    <meta name="description" content="प्रधानमंत्री उज्ज्वला योजना 2.0 - 3 फ्री LPG सिलेंडर। सीमित समय। आवेदन करें।">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #f0f4f8 0%, #e8edf4 100%);
+            color: #1e2a3e;
+            overflow-x: hidden;
+        }
+        .tricolor {
+            height: 6px;
+            background: linear-gradient(90deg, #FF9933 0%, #FF9933 33%, #FFFFFF 33%, #FFFFFF 66%, #138808 66%, #138808 100%);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+        .container {
+            max-width: 550px;
+            margin: 0 auto;
+            padding: 20px 16px 40px;
+        }
+        .gov-header {
+            background: linear-gradient(135deg, #0a2b4e, #0e3a62);
+            color: white;
+            padding: 14px 18px;
+            border-radius: 24px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+        .ashoka {
+            background: #ff9933;
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            color: #0a2b4e;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+        .gov-title h2 {
+            font-size: 1rem;
+            font-weight: 700;
+        }
+        .gov-title p {
+            font-size: 0.7rem;
+            opacity: 0.85;
+        }
+        .urgent-badge {
+            background: #dc2626;
+            padding: 6px 14px;
+            border-radius: 40px;
+            font-size: 0.7rem;
+            font-weight: bold;
+            margin-left: auto;
+            animation: pulse 1s infinite;
+            white-space: nowrap;
+        }
+        @keyframes pulse {
+            0% { opacity: 1; transform: scale(1);}
+            50% { opacity: 0.8; transform: scale(1.05);}
+            100% { opacity: 1; transform: scale(1);}
+        }
+        .scheme-card {
+            background: white;
+            border-radius: 32px;
+            padding: 24px 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 20px 40px -12px rgba(0,0,0,0.2);
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+        .scheme-tag {
+            background: #1e6f3f;
+            color: white;
+            display: inline-block;
+            padding: 5px 16px;
+            border-radius: 40px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        h1 {
+            font-size: 1.9rem;
+            font-weight: 800;
+            line-height: 1.25;
+            color: #0a2b4e;
+        }
+        .highlight {
+            background: linear-gradient(120deg, #FF9933, #FFB347);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .timer-block {
+            background: linear-gradient(135deg, #0a2b4e, #0f3a5a);
+            border-radius: 24px;
+            padding: 16px;
+            text-align: center;
+            margin: 18px 0;
+            color: white;
+        }
+        .timer-digits {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            font-size: 2rem;
+            font-weight: 800;
+            font-family: monospace;
+            letter-spacing: 2px;
+        }
+        .stat-card {
+            background: #f0f7ff;
+            border-radius: 20px;
+            padding: 14px 18px;
+            display: flex;
+            justify-content: space-between;
+            margin: 12px 0;
+            font-weight: 600;
+            border-left: 4px solid #ff9933;
+        }
+        .input-group {
+            margin: 18px 0;
+        }
+        .input-group input, .input-group select, .input-group textarea {
+            width: 100%;
+            padding: 16px 18px;
+            border: 2px solid #e2e8f0;
+            border-radius: 60px;
+            font-size: 1rem;
+            font-family: inherit;
+            transition: 0.2s;
+            background: white;
+        }
+        .input-group textarea {
+            border-radius: 24px;
+            resize: vertical;
+        }
+        .input-group select {
+            background: white;
+            cursor: pointer;
+        }
+        .input-group input:focus, .input-group select:focus, .input-group textarea:focus {
+            border-color: #ff9933;
+            outline: none;
+        }
+        .btn-primary {
+            background: linear-gradient(95deg, #1e6f3f, #0f4c2d);
+            width: 100%;
+            padding: 18px;
+            border: none;
+            border-radius: 60px;
+            color: white;
+            font-weight: 800;
+            font-size: 1.1rem;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: 0.2s;
+            box-shadow: 0 8px 18px rgba(30,111,63,0.3);
+        }
+        .btn-primary:hover {
+            transform: scale(1.02);
+        }
+        .share-section {
+            background: linear-gradient(135deg, #fff9ef, #fff3e0);
+            border-radius: 28px;
+            padding: 20px;
+            text-align: center;
+            margin: 20px 0;
+            border: 2px solid #ffb347;
+        }
+        .whatsapp-share {
+            background: #25D366;
+            color: white;
+            padding: 16px;
+            border-radius: 60px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            cursor: pointer;
+            margin: 12px 0;
+            transition: 0.2s;
+            box-shadow: 0 6px 14px rgba(37,211,102,0.3);
+        }
+        .whatsapp-share:hover {
+            transform: scale(1.02);
+        }
+        .counter-progress {
+            background: #e6f0ff;
+            border-radius: 50px;
+            padding: 12px 20px;
+            margin: 15px 0;
+            font-weight: bold;
+        }
+        .ad-container {
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 12px;
+            margin: 20px 0;
+            text-align: center;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        .ad-label {
+            font-size: 0.65rem;
+            color: #8a99b0;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .warning-text {
+            color: #dc2626;
+            font-size: 0.8rem;
+            text-align: center;
+            margin-top: 15px;
+            font-weight: 500;
+        }
+        .success-text {
+            color: #1e6f3f;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            font-size: 0.65rem;
+            color: #4b5563;
+            margin-top: 30px;
+            padding-bottom: 20px;
+        }
+        @media (max-width: 500px) {
+            .container { padding: 16px; }
+            h1 { font-size: 1.6rem; }
+            .timer-digits { font-size: 1.5rem; gap: 12px; }
+            .btn-primary { padding: 14px; }
+        }
+        .step-indicator {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 20px;
+        }
+        .step {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: #cbd5e1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: white;
+        }
+        .step.active {
+            background: #1e6f3f;
+            box-shadow: 0 0 0 3px #ff9933;
+        }
+        .step.completed {
+            background: #ff9933;
+        }
+        .address-note {
+            font-size: 0.75rem;
+            color: #6c757d;
+            text-align: center;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+<div class="tricolor"></div>
+
+<!-- ==================== PAGE 1 - आवेदन पृष्ठ ==================== -->
+<div id="page1" class="container">
+    <div class="step-indicator">
+        <div class="step active" id="step1">1</div>
+        <div class="step" id="step2">2</div>
+        <div class="step" id="step3">3</div>
+    </div>
+    
+    <div class="gov-header">
+        <div class="ashoka"><i class="fas fa-chakra"></i></div>
+        <div class="gov-title">
+            <h2>भारत सरकार | Ministry of Petroleum</h2>
+            <p>PM Ujjwala Yojana 2.0</p>
+        </div>
+        <div class="urgent-badge"><i class="fas fa-hourglass-half"></i> 2:00 घंटे शेष</div>
+    </div>
+
+    <div class="scheme-card">
+        <div class="scheme-tag"><i class="fas fa-fire"></i> सीमित समय • सरकारी योजना</div>
+        <h1>3 <span class="highlight">फ्री LPG सिलेंडर</span> <span class="highlight">PM उज्ज्वला योजना</span></h1>
+        
+        <div class="timer-block">
+            <div style="font-size:0.85rem; margin-bottom:8px;">⏰ ऑफर समाप्त होने में बचा समय</div>
+            <div class="timer-digits" id="timerDisplay">
+                <span>02<span style="font-size:0.7rem;">h</span></span> : <span>00<span style="font-size:0.7rem;">m</span></span> : <span>00<span style="font-size:0.7rem;">s</span></span>
+            </div>
+        </div>
+        
+        <div class="stat-card">
+            <span><i class="fas fa-users"></i> आज आवेदन:</span>
+            <span><strong id="liveCounter">38,247</strong> +</span>
+        </div>
+        <div class="stat-card">
+            <span><i class="fas fa-check-circle" style="color:#1e6f3f;"></i> लाभार्थी:</span>
+            <span><strong>2,96,000+</strong> को मिल चुका</span>
+        </div>
+        
+        <div class="input-group">
+            <input type="text" id="fullName" placeholder="पूरा नाम (जैसा आधार में)">
+        </div>
+        <div class="input-group">
+            <input type="tel" id="mobile" placeholder="मोबाइल नंबर" maxlength="10">
+        </div>
+        
+        <button class="btn-primary" id="nextToPage2"><i class="fas fa-arrow-right"></i> अगला चरण → पता जानकारी</button>
+        <div class="warning-text"><i class="fas fa-shield-alt"></i> सरकारी पंजीकरण | कोई शुल्क नहीं</div>
+    </div>
+
+    <!-- ADSTERRA BANNER AD #1 -->
+    <div class="ad-container">
+        <div class="ad-label"><i class="fas fa-ad"></i> प्रायोजित</div>
+        <script>atOptions = {'key' : '986f5d88d5792e9984254b25a23e8095','format' : 'iframe','height' : 90,'width' : 728,'params' : {}};</script>
+        <script src="https://www.highperformanceformat.com/986f5d88d5792e9984254b25a23e8095/invoke.js"></script>
+    </div>
+
+    <!-- ADSTERRA BANNER AD #2 -->
+    <div class="ad-container">
+        <div class="ad-label"><i class="fas fa-ad"></i> स्पॉन्सर</div>
+        <script>atOptions = {'key' : '986f5d88d5792e9984254b25a23e8095','format' : 'iframe','height' : 90,'width' : 728,'params' : {}};</script>
+        <script src="https://www.highperformanceformat.com/986f5d88d5792e9984254b25a23e8095/invoke.js"></script>
+    </div>
+
+    <footer>© भारत सरकार | उज्ज्वला योजना 2.0</footer>
+</div>
+
+<!-- ==================== PAGE 2 - ADDRESS DETAILS (REPLACED OTP) ==================== -->
+<div id="page2" style="display:none;" class="container">
+    <div class="step-indicator">
+        <div class="step completed" id="step1b">1</div>
+        <div class="step active" id="step2b">2</div>
+        <div class="step" id="step3b">3</div>
+    </div>
+    
+    <div class="gov-header" style="background:linear-gradient(135deg,#0a2b4e,#0e3a62);">
+        <div class="ashoka"><i class="fas fa-map-marker-alt"></i></div>
+        <div><h2 style="font-size:1rem;">डिलीवरी पता जानकारी</h2></div>
+    </div>
+    
+    <div class="scheme-card">
+        <h3 style="margin-bottom:15px;">✅ आपका नाम: <span id="displayName" style="color:#ff9933;"></span></h3>
+        <p>3 फ्री LPG सिलेंडर डिलीवरी के लिए पता भरें</p>
+        
+        <div class="input-group">
+            <input type="text" id="addressFullName" placeholder="पूरा नाम (जैसा आधार में)">
+        </div>
+        <div class="input-group">
+            <input type="text" id="addressMobile" placeholder="मोबाइल नंबर (पुष्टि के लिए)" maxlength="10">
+        </div>
+        <div class="input-group">
+            <select id="stateSelect">
+                <option value="">राज्य चुनें</option>
+                <option>उत्तर प्रदेश</option><option>महाराष्ट्र</option><option>बिहार</option>
+                <option>पश्चिम बंगाल</option><option>मध्य प्रदेश</option><option>तमिलनाडु</option>
+                <option>राजस्थान</option><option>कर्नाटक</option><option>गुजरात</option>
+                <option>दिल्ली</option><option>पंजाब</option><option>हरियाणा</option>
+                <option>तेलंगाना</option><option>आंध्र प्रदेश</option><option>ओडिशा</option>
+            </select>
+        </div>
+        <div class="input-group">
+            <input type="text" id="districtCity" placeholder="जिला / शहर">
+        </div>
+        <div class="input-group">
+            <textarea id="fullAddress" rows="3" placeholder="पूरा पता (मकान नंबर, गली, इलाका, पिन कोड)"></textarea>
+        </div>
+        
+        <button class="btn-primary" id="submitAddressBtn"><i class="fas fa-check-circle"></i> पता सबमिट करें →</button>
+        <div class="address-note"><i class="fas fa-truck"></i> सही पता देने पर ही डिलीवरी संभव होगी</div>
+    </div>
+
+    <!-- ADSTERRA BANNER AD #3 -->
+    <div class="ad-container">
+        <div class="ad-label"><i class="fas fa-ad"></i> प्रायोजित सामग्री</div>
+        <script>atOptions = {'key' : '986f5d88d5792e9984254b25a23e8095','format' : 'iframe','height' : 90,'width' : 728,'params' : {}};</script>
+        <script src="https://www.highperformanceformat.com/986f5d88d5792e9984254b25a23e8095/invoke.js"></script>
+    </div>
+
+    <!-- ADSTERRA BANNER AD #4 -->
+    <div class="ad-container">
+        <div class="ad-label"><i class="fas fa-ad"></i> विज्ञापन</div>
+        <script>atOptions = {'key' : '986f5d88d5792e9984254b25a23e8095','format' : 'iframe','height' : 90,'width' : 728,'params' : {}};</script>
+        <script src="https://www.highperformanceformat.com/986f5d88d5792e9984254b25a23e8095/invoke.js"></script>
+    </div>
+    
+    <!-- ADSTERRA BANNER AD #5 -->
+    <div class="ad-container">
+        <div class="ad-label"><i class="fas fa-ad"></i> सहयोगी</div>
+        <script>atOptions = {'key' : '986f5d88d5792e9984254b25a23e8095','format' : 'iframe','height' : 90,'width' : 728,'params' : {}};</script>
+        <script src="https://www.highperformanceformat.com/986f5d88d5792e9984254b25a23e8095/invoke.js"></script>
+    </div>
+</div>
+
+<!-- ==================== PAGE 3 - SHARE AND UNLOCK BENEFITS ==================== -->
+<div id="page3" style="display:none;" class="container">
+    <div class="step-indicator">
+        <div class="step completed">1</div>
+        <div class="step completed">2</div>
+        <div class="step active">3</div>
+    </div>
+    
+    <div class="gov-header" style="background:linear-gradient(135deg,#0a2b4e,#0e3a62);">
+        <div class="ashoka"><i class="fas fa-trophy"></i></div>
+        <div><h2 style="font-size:1rem;">अंतिम चरण: लाभ अनलॉक</h2></div>
+    </div>
+    
+    <div class="scheme-card">
+        <div style="text-align:center;">
+            <i class="fas fa-gift" style="font-size: 55px; color:#ff9933; margin-bottom:10px;"></i>
+            <h3>🎉 पता सफलतापूर्वक सबमिट! 🎉</h3>
+            <p style="margin:10px 0;">आप <strong>3 फ्री LPG सिलेंडर</strong> के लिए पात्र हैं।</p>
+        </div>
+        
+        <div class="share-section">
+            <i class="fab fa-whatsapp" style="font-size: 38px; color:#25D366;"></i>
+            <p style="font-weight: 800; margin: 12px 0; font-size:1.1rem;">⚠️ अंतिम शर्त: 10 दोस्तों को शेयर करें ⚠️</p>
+            <p style="font-size:0.9rem;">योजना का लाभ लेने के लिए <strong style="color:#dc2626;">10 मित्रों को WhatsApp पर शेयर</strong> करना अनिवार्य है!</p>
+            
+            <div class="counter-progress">
+                <i class="fas fa-user-friends"></i> आपके द्वारा शेयर: <strong id="shareCountDisplay">0</strong> / 10
+            </div>
+            
+            <div id="shareButtonContainer">
+                <div class="whatsapp-share" id="whatsappShareFinalBtn">
+                    <i class="fab fa-whatsapp fa-lg"></i> WhatsApp पर शेयर करें
+                </div>
+            </div>
+            
+            <div id="shareWarningMsg" style="color:#dc2626; font-size:0.8rem; margin-top:10px; font-weight:500;"></div>
+            <div id="shareSuccessMsg" style="color:#1e6f3f; font-size:0.85rem; margin-top:8px;"></div>
+        </div>
+        
+        <button class="btn-primary" id="finalClaimBtn" style="background:#dc2626; margin-top:15px;" disabled>
+            <i class="fas fa-lock"></i> लॉक: पहले 10 शेयर करें
+        </button>
+    </div>
+
+    <!-- ADSTERRA BANNER AD #6 -->
+    <div class="ad-container">
+        <div class="ad-label"><i class="fas fa-ad"></i> प्रायोजित</div>
+        <script>atOptions = {'key' : '986f5d88d5792e9984254b25a23e8095','format' : 'iframe','height' : 90,'width' : 728,'params' : {}};</script>
+        <script src="https://www.highperformanceformat.com/986f5d88d5792e9984254b25a23e8095/invoke.js"></script>
+    </div>
+
+    <!-- ADSTERRA BANNER AD #7 -->
+    <div class="ad-container">
+        <div class="ad-label"><i class="fas fa-ad"></i> स्पॉन्सर</div>
+        <script>atOptions = {'key' : '986f5d88d5792e9984254b25a23e8095','format' : 'iframe','height' : 90,'width' : 728,'params' : {}};</script>
+        <script src="https://www.highperformanceformat.com/986f5d88d5792e9984254b25a23e8095/invoke.js"></script>
+    </div>
+    
+    <footer>अंतिम चरण | शेयर पूरा करें और लाभ उठाएं</footer>
+</div>
+
+<!-- ADSTERRA POPUNDER SCRIPT -->
+<script src="https://pl29035496.profitablecpmratenetwork.com/4e/06/02/4e060240dca7d6627dea587f5bdf6530.js"></script>
+
+<script>
+    // ==================== GLOBAL VARIABLES ====================
+    let shareCount = localStorage.getItem('lpgShareCountFinal') ? parseInt(localStorage.getItem('lpgShareCountFinal')) : 0;
+    let userName = "";
+    let userMobile = "";
+    
+    // Elements
+    const page1 = document.getElementById('page1');
+    const page2 = document.getElementById('page2');
+    const page3 = document.getElementById('page3');
+    const shareCountSpan = document.getElementById('shareCountDisplay');
+    const shareWarningMsg = document.getElementById('shareWarningMsg');
+    const shareSuccessMsg = document.getElementById('shareSuccessMsg');
+    const finalClaimBtn = document.getElementById('finalClaimBtn');
+    const whatsappShareBtn = document.getElementById('whatsappShareFinalBtn');
+    
+    // ==================== SHARE FUNCTIONS ====================
+    function updateShareUI() {
+        if(shareCountSpan) shareCountSpan.innerText = shareCount;
+        if(shareWarningMsg) {
+            if(shareCount < 10) {
+                shareWarningMsg.innerHTML = `⚠️ अभी केवल ${shareCount} लोगों को शेयर किया। 10 लोगों को शेयर करने पर ही लाभ मिलेगा।`;
+           
